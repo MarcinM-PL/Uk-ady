@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+    <style>
+         body{
+            background-color: silver;
+
+
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            font-size: large;
+            margin: 50%;
+        }
+        a:hover{
+            color:whitesmoke
+        }
+        div{
+           
+            border-radius: 10px;
+        }
+        img{
+            width: 30%;
+            border-radius: 50px;
+        }
+        li{
+            font-size: large;
+        }
+
+
+    </style>
+</head>
+<body>
+     <a href="index.html">powrót</a>
+<div style="display: grid; grid-template-columns: 1fr; gap: 10px; place-items: center;">  
+    <div style="display: grid; grid-template-columns: 1fr 1fr; margin-top: 100px;">
+        <h1 style="margin-left: 50px; text-align: right;">Tytuł</h1>
+        <img src="zadanie.jpg" style="margin-left: 50px;">
+    </div>
+    <ul style="display: grid; grid-template-columns: 1fr 1fr 1fr;">
+        <li style="margin-left: 50px;">lista1</li>
+        <li style="margin-left: 50px;">lista2</li>
+        <li style="margin-left: 50px;">lista3</li>
+    </ul>
+    <div style="display: grid; grid-template-columns: 1fr 1fr;">
+        <div style=" max-width: 300px; margin-left: 50px;">
+            <img src="zadanie.jpg" style="margin-left: 5px;">
+            <img src="zadanie.jpg" style="margin-left: 5px;">
+        </div>
+        <div style=" max-width: 300px; margin-left: 50px;">
+            <img src="zadanie.jpg" style="margin-left: 5px;">
+            <img src="zadanie.jpg" style="margin-left: 5px;">
+        </div>  
+    </div> 
+</div>
+ </body>
+</html>
